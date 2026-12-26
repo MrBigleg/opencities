@@ -83,7 +83,7 @@
     100.518
   ],
   "reach": 6000,
-  "elevation": 7.4,
+  "elevation": 8,
   "completed": [
     {
       "id": "w1220077569",
@@ -97,7 +97,7 @@
   "qualifies": "Bangkok has about 5,527,948 people.",
   "osm": "relation/92277",
   "wikidata": "Q1861",
-  "style": "bangkok",
+  "style": "singapore",
   "maintainers": [
     "MrBigleg"
   ],
@@ -114,7 +114,7 @@
     "trees": 59628,
     "mappedTrees": 14441
   },
-  "relief": 13,
+  "relief": 19,
   "built": "2026-12-26",
   "added": "2026-12-26",
   "view": {
@@ -135,11 +135,98 @@
     "rise": -0.2
   },
   "landmarks": [
-    {"id":"r18593471","name":"Grand Palace","also":["w23482988","w23482989","w23482990","w23482983","w82541999"],"wikidata":"Q873769","names":{"zh":"曼谷大皇宫","es":"Gran Palacio de Bangkok","fr":"Palais royal","ja":"王宮","de":"Großer Palast","pt":"Grande Palácio de Bangkok","it":"Grande palazzo reale","ko":"방콕 왕궁","pl":"Wielki Pałac Królewski","ru":"Большой дворец","he":"ארמון מלך תאילנד","fi":"Suuri palatsi","ar":"القصر الكبير","id":"Istana Raja","tr":"Grand Palace","vi":"Cung điện Hoàng gia Thái Lan","ne":"ग्रान्ड प्यालेस"}},
-    {"id":"w23482275","name":"Wat Arun","wikidata":"Q724970","names":{"zh":"黎明寺","es":"Wat Arun","fr":"Wat Arun","ja":"ワット・アルンラーチャワラーラーム","de":"Wat Arun","pt":"Wat Arun","it":"Wat Arun","ko":"왓 아룬","hi":"वाट अरुण","pl":"Wat Arun","ru":"Ват Арун","he":"ואט ארון","fi":"Wat Arun","id":"Wat Arun","tr":"Wat Arun","vi":"Wat Arun"}},
-    {"id":"w243936903","name":"Golden Mount","also":["w88359228"],"wikidata":"Q13017449","names":{}},
-    {"id":"w444651219","name":"King Power MahaNakhon","names":{"zh":"大京都大厦","es":"MakaNakhon","fr":"MahaNakhon","ja":"マハナコン","de":"Maha Nakhon","pt":"MahaNakhon","it":"MahaNakhon","ko":"마하나콘","pl":"King Power Mahanakhon","ru":"MahaNakhon","he":"קינג פאוור מהאנהון","ar":"كينج باور ماهناخون","id":"MahaNakhon","vi":"MahaNakhon"}},
-    {"id":"r18728184","name":"Baiyoke Tower II","names":{"fr":"Baiyoke Sky Hotel","ja":"バイヨーク・スカイ・ホテル","de":"Baiyoke Sky Hotel"}}
+    {
+      "id": "r18593471",
+      "name": "Grand Palace",
+      "also": [
+        "w23482988",
+        "w23482989",
+        "w23482990",
+        "w23482983",
+        "w82541999"
+      ],
+      "wikidata": "Q873769",
+      "names": {
+        "zh": "曼谷大皇宫",
+        "es": "Gran Palacio de Bangkok",
+        "fr": "Palais royal",
+        "ja": "王宮",
+        "de": "Großer Palast",
+        "pt": "Grande Palácio de Bangkok",
+        "it": "Grande palazzo reale",
+        "ko": "방콕 왕궁",
+        "pl": "Wielki Pałac Królewski",
+        "ru": "Большой дворец",
+        "he": "ארמון מלך תאילנד",
+        "fi": "Suuri palatsi",
+        "ar": "القصر الكبير",
+        "id": "Istana Raja",
+        "tr": "Grand Palace",
+        "vi": "Cung điện Hoàng gia Thái Lan",
+        "ne": "ग्रान्ड प्यालेस"
+      }
+    },
+    {
+      "id": "w23482275",
+      "name": "Wat Arun",
+      "wikidata": "Q724970",
+      "names": {
+        "zh": "黎明寺",
+        "es": "Wat Arun",
+        "fr": "Wat Arun",
+        "ja": "ワット・アルンラーチャワラーラーム",
+        "de": "Wat Arun",
+        "pt": "Wat Arun",
+        "it": "Wat Arun",
+        "ko": "왓 아룬",
+        "hi": "वाट अरुण",
+        "pl": "Wat Arun",
+        "ru": "Ват Арун",
+        "he": "ואט ארון",
+        "fi": "Wat Arun",
+        "id": "Wat Arun",
+        "tr": "Wat Arun",
+        "vi": "Wat Arun"
+      }
+    },
+    {
+      "id": "w243936903",
+      "name": "Golden Mount",
+      "also": [
+        "w88359228"
+      ],
+      "wikidata": "Q13017449",
+      "names": {}
+    },
+    {
+      "id": "w444651219",
+      "name": "King Power MahaNakhon",
+      "names": {
+        "zh": "大京都大厦",
+        "es": "MakaNakhon",
+        "fr": "MahaNakhon",
+        "ja": "マハナコン",
+        "de": "Maha Nakhon",
+        "pt": "MahaNakhon",
+        "it": "MahaNakhon",
+        "ko": "마하나콘",
+        "pl": "King Power Mahanakhon",
+        "ru": "MahaNakhon",
+        "he": "קינג פאוור מהאנהון",
+        "ar": "كينج باور ماهناخون",
+        "id": "MahaNakhon",
+        "vi": "MahaNakhon"
+      }
+    },
+    {
+      "id": "r18728184",
+      "name": "Baiyoke Tower II",
+      "names": {
+        "fr": "Baiyoke Sky Hotel",
+        "ja": "バイヨーク・スカイ・ホテル",
+        "de": "Baiyoke Sky Hotel"
+      }
+    }
   ],
   "sources": [
     {
