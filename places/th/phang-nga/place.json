@@ -63,7 +63,7 @@
     "mappedTrees": 1
   },
   "relief": 389,
-  "built": "2026-12-26",
+  "built": "2026-12-27",
   "added": "2026-12-26",
   "view": {
     "at": [
@@ -84,13 +84,92 @@
     "rise": -0.05
   },
   "landmarks": [
-    {"id":"r20967815","name":"James Bond Island","wikidata":"Q1195730","names":{"zh":"007岛","es":"Ko Tapu","fr":"Khao Phing Kan","ja":"ピンカン島","de":"Khao Phing Kan","pt":"Khao Phing Kan","it":"Khao Phing Kan","ko":"코 타푸","hi":"खाओ फिनग कन्","ru":"Тапу","he":"קו טאפו","fi":"Khow-Ping-Kan","ar":"كو تابو","tr":"Khao Phing Kan","vi":"Đảo James Bond","th":"เขาพิงกัน"}},
-    {"id":"w37840025","name":"Ko Panyi","wikidata":"Q35666803","names":{"th":"เกาะปันหยี"}},
-    {"id":"n14376680662","name":"Wat Suwan Khuha","wikidata":"Q50418332","shape":[{"ends":[[8.4287,98.472],[8.4292,98.4725]],"width":40,"low":5,"high":45}],"names":{"de":"Wat Suwan Khuha","th":"วัดสุวรรณคูหา"}},
-    {"id":"n1641043444","name":"Phung Chang Cave","shape":[{"ends":[[8.4429,98.5155],[8.4429,98.516]],"width":50,"low":20,"high":75}]},
-    {"id":"w1561656796","name":"Phang Nga Museum"}
+    {
+      "id": "r20967815",
+      "name": "James Bond Island",
+      "wikidata": "Q1195730",
+      "names": {
+        "zh": "007岛",
+        "es": "Ko Tapu",
+        "fr": "Khao Phing Kan",
+        "ja": "ピンカン島",
+        "de": "Khao Phing Kan",
+        "pt": "Khao Phing Kan",
+        "it": "Khao Phing Kan",
+        "ko": "코 타푸",
+        "hi": "खाओ फिनग कन्",
+        "ru": "Тапу",
+        "he": "קו טאפו",
+        "fi": "Khow-Ping-Kan",
+        "ar": "كو تابو",
+        "tr": "Khao Phing Kan",
+        "vi": "Đảo James Bond",
+        "th": "เขาพิงกัน"
+      }
+    },
+    {
+      "id": "w37840025",
+      "name": "Ko Panyi",
+      "wikidata": "Q35666803",
+      "names": {
+        "th": "เกาะปันหยี"
+      }
+    },
+    {
+      "id": "n14376680662",
+      "name": "Wat Suwan Khuha",
+      "wikidata": "Q50418332",
+      "shape": [
+        {
+          "ends": [
+            [
+              8.4287,
+              98.472
+            ],
+            [
+              8.4292,
+              98.4725
+            ]
+          ],
+          "width": 40,
+          "low": 5,
+          "high": 45
+        }
+      ],
+      "names": {
+        "de": "Wat Suwan Khuha",
+        "th": "วัดสุวรรณคูหา"
+      }
+    },
+    {
+      "id": "n1641043444",
+      "name": "Phung Chang Cave",
+      "shape": [
+        {
+          "ends": [
+            [
+              8.4429,
+              98.5155
+            ],
+            [
+              8.4429,
+              98.516
+            ]
+          ],
+          "width": 50,
+          "low": 20,
+          "high": 75
+        }
+      ]
+    },
+    {
+      "id": "w1561656796",
+      "name": "Phang Nga Museum"
+    }
   ],
-  "private": ["w665172253"],
+  "private": [
+    "w665172253"
+  ],
   "sources": [
     {
       "name": "OpenStreetMap contributors",

@@ -1,6 +1,7 @@
 // Phang Nga: the town, and the bay as far as James Bond Island. The map lacks many of the houses. The world's heights come from space, 30 m apart, and blur the limestone islands of the bay. They stand Ko Tapu, a rock in the sea, on a hill 13 m high, and leave Ko Panyi's cliff out. This mends both, and keeps the seabed at the sea.
 import { inside, METERS } from "../geo.mjs";
 import { worldHeights } from "../ground.mjs";
+import { WORLDCOVER, woodsFrom } from "../landcover.mjs";
 import { overturePieces } from "../overture.mjs";
 import { unmapped } from "../rio.mjs";
 
@@ -39,7 +40,9 @@ export async function phangNgaGround([s, w, n, e], say = () => {}) {
   };
 }
 
+// Ground heights 54 m apart, as on Koh Samui. At 33 m the ground had 685,584 points, and phones froze while they were measured and drawn for the first time.
 export default {
-  box: [8.2, 98.35, 8.53, 98.67], ground: phangNgaGround, outlines: overturePieces, houses: unmapped, mountains: true,
+  step: 54,
+  box: [8.2, 98.35, 8.53, 98.67], ground: phangNgaGround, outlines: overturePieces, houses: unmapped, mountains: true, woods: woodsFrom, woodsSource: WORLDCOVER,
   source: { name: "Overture Maps Foundation, from Microsoft Global ML Building Footprints and Google Open Buildings", license: "ODbL-1.0 (Microsoft); CC BY 4.0, also offered under ODbL-1.0 (Google)", url: "https://docs.overturemaps.org/attribution/", used: "Houses that OpenStreetMap doesn't have" },
 };
